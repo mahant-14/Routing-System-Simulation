@@ -1,0 +1,12 @@
+phase1
+phase2
+phase3
+*.o
+*.out
+build/
+
+# Don't commit large generated JSON test data (per spec, only generator scripts go in the repo)
+test_data/*.json
+!test_data/samples/*.json
+
+.DS_Store
